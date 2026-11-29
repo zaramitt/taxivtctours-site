@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Léo Chauffeur
+N:Chauffeur;Léo;;;
+TEL;TYPE=CELL,VOICE:+33624761518
+TEL;TYPE=WORK,VOICE:+33624761518
+ORG:Green VTC
+TITLE:Chauffeur VTC
+URL:https://taxivtctours.fr
+NOTE:Votre chauffeur privé à Tours et en Touraine
+END:VCARD

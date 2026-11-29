@@ -1,0 +1,37 @@
+# Redirections Cloudflare Pages (301 = définitive). Les règles sont lues de haut en bas.
+
+# Anciennes adresses de pages (redirections qui existaient dans Shopify)
+/pages/vtc-tours-cdg           /pages/vtc-tours-aeroport-cdg            301
+/pages/vtc-tours-orly          /pages/vtc-tours-aeroport-orly           301
+/pages/vtc-tours-val-de-loire  /pages/vtc-tours-aeroport-val-de-loire   301
+
+# Articles déplacés du blog Journal vers le blog Infos (liens internes qui renvoyaient 404 sur Shopify)
+/blogs/journal/taxi-joue-les-tours                  /blogs/infos/taxi-joue-les-tours                  301
+/blogs/journal/taxi-tours-24h-24                    /blogs/infos/taxi-tours-24h-24                    301
+/blogs/journal/taxi-tours-pas-cher                  /blogs/infos/taxi-tours-pas-cher                  301
+/blogs/journal/taxi-tours-reservation-en-ligne      /blogs/infos/taxi-tours-reservation-en-ligne      301
+/blogs/journal/vtc-chambord-depuis-tours            /blogs/infos/vtc-chambord-depuis-tours            301
+/blogs/journal/vtc-chenonceau-depuis-tours          /blogs/infos/vtc-chenonceau-depuis-tours          301
+/blogs/journal/vtc-degustation-vouvray-depuis-tours /blogs/infos/vtc-degustation-vouvray-depuis-tours 301
+
+# Anciens sitemaps Shopify -> nouveau sitemap
+/sitemap_*        /sitemap.xml   301
+
+# Adresses propres à Shopify (boutique, panier, compte…) -> accueil
+/collections      /   301
+/collections/*    /   301
+/products         /   301
+/products/*       /   301
+/cart             /   301
+/cart/*           /   301
+/account          /   301
+/account/*        /   301
+/checkout         /   301
+/checkout/*       /   301
+/checkouts/*      /   301
+/orders/*         /   301
+/search           /   301
+/blogs/journal/tagged/*   /blogs/journal   301
+/blogs/infos/tagged/*     /blogs/infos     301
+/fr/*             /:splat   301
+/en/*             /:splat   301
