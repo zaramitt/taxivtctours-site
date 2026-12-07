@@ -22,9 +22,8 @@
         "priceRange": "€€",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "65 rue de Parçay",
           "addressLocality": "Tours",
-          "postalCode": "37100",
+          "addressRegion": "Indre-et-Loire",
           "addressCountry": "FR"
         },
         "geo": { "@type": "GeoCoordinates", "latitude": 47.42, "longitude": 0.72 },
@@ -50,17 +49,19 @@
           "opens": "00:00",
           "closes": "23:59"
         },
-        "sameAs": []
+        "alternateName": "Green Cab",
+        "sameAs": ["https://www.google.com/search?kgmid=/g/11nc7hcl5y"],
+        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Forfaits à prix fixe", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tours → aéroport Paris-CDG"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "450"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tours → aéroport Paris-Orly"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "400"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tours → gare Saint-Pierre-des-Corps"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "20"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tours → aéroport Tours Val de Loire"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "15"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tours → Amboise"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "55"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tours → Blois"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "85"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "La Défense → aéroport Roissy-CDG"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "60"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "La Défense → aéroport Orly"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "50"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "La Défense → aéroport Beauvais"}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "price": "160"}}]}
       }
       </script>
 
 <meta property="og:site_name" content="Taxi VTC tours">
 <meta property="og:url" content="https://taxivtctours.fr/">
-<meta property="og:title" content="Taxi VTC tours">
+<meta property="og:title" content="Green VTC : taxi et VTC à Tours et La Défense, prix fixes 24h/24">
 <meta property="og:type" content="website">
-<meta property="og:description" content="Taxi VTC tours"><meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Taxi VTC tours">
-<meta name="twitter:description" content="Taxi VTC tours">
+<meta property="og:description" content="Taxi et VTC à Tours et La Défense : Tours → CDG 450 €, Tours → Orly 400 €, La Défense → CDG 60 €, gare Saint-Pierre-des-Corps dès 20 €. Tesla premium, sans majoration nuit ni week-end."><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Green VTC : taxi et VTC à Tours et La Défense, prix fixes 24h/24">
+<meta name="twitter:description" content="Taxi et VTC à Tours et La Défense : Tours → CDG 450 €, Tours → Orly 400 €, La Défense → CDG 60 €, gare Saint-Pierre-des-Corps dès 20 €. Tesla premium, sans majoration nuit ni week-end.">
 
 
     <script src="/assets/constants.js" defer="defer"></script>
@@ -526,7 +527,7 @@
     window.VTC = window.VTC || {};
     window.VTC.config = {
       googleMapsApiKey: "AIzaSyCNYKQw6dCsS49-bPsJtc5hyx4YB37CA-o",
-      baseAddress: "65 rue de Parçay, 37100 Tours",
+      baseAddress: "Tours, France",
       pricePerKm: "2.00",
       pricePerHour: "20",
       priceMin: "15",
@@ -743,7 +744,7 @@
           </div>
           <div class="vtc-forfait__price">
             <span class="vtc-forfait__from-label">à partir de</span>
-            <strong>20€ — 30€</strong>
+            <strong>20 €</strong>
           </div>
           <div class="vtc-forfait__meta">
             <span>🕓 15 min</span>
@@ -764,7 +765,7 @@
           </div>
           <div class="vtc-forfait__price">
             <span class="vtc-forfait__from-label">à partir de</span>
-            <strong>15€ — 25€</strong>
+            <strong>15 €</strong>
           </div>
           <div class="vtc-forfait__meta">
             <span>🕓 15 min</span>
@@ -814,7 +815,7 @@
     window.VTC = window.VTC || {};
     window.VTC.config = {
       googleMapsApiKey: "AIzaSyCNYKQw6dCsS49-bPsJtc5hyx4YB37CA-o",
-      baseAddress: "65 rue de Parçay, 37100 Tours",
+      baseAddress: "Tours, France",
       pricePerKm: "2.00",
       pricePerHour: "20",
       priceMin: "15",
@@ -1339,7 +1340,7 @@
             <span>Combien coûte un VTC à Tours ?</span>
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <div class="vtc-faq__answer"><p>Nos tarifs sont fixes et annoncés à l'avance. Courses locales dès 15€, <a href='/pages/taxi-tours-gare-saint-pierre-des-corps'>gare Saint-Pierre-des-Corps 20-30€</a>, <a href='/pages/vtc-tours-amboise'>Amboise 55-65€</a>, <a href='/pages/vtc-tours-aeroport-cdg'>aéroport CDG 450€</a>. Pas de majoration nuit, week-end ou jour férié. <a href='/#simulateur'>Estimez votre course en ligne</a>.</p></div>
+          <div class="vtc-faq__answer"><p>Nos tarifs sont fixes et annoncés à l'avance. Courses locales dès 15€, <a href='/pages/taxi-tours-gare-saint-pierre-des-corps'>gare Saint-Pierre-des-Corps 20 €</a>, <a href='/pages/vtc-tours-amboise'>Amboise 55 €</a>, <a href='/pages/vtc-tours-aeroport-cdg'>aéroport CDG 450€</a>. Pas de majoration nuit, week-end ou jour férié. <a href='/#simulateur'>Estimez votre course en ligne</a>.</p></div>
         </details>
       
         <details class="vtc-faq__item" >
@@ -1450,7 +1451,7 @@
     
     { "@type": "Question", "name": "Comment réserver un VTC à Tours ?", "acceptedAnswer": { "@type": "Answer", "text": "Via notre formulaire en ligne, par téléphone au 06 24 76 15 18 ou par WhatsApp. Confirmation par email sous 30 minutes. Pour les entreprises, consultez notre page devis sur-mesure." } },
     
-    { "@type": "Question", "name": "Combien coûte un VTC à Tours ?", "acceptedAnswer": { "@type": "Answer", "text": "Nos tarifs sont fixes et annoncés à l'avance. Courses locales dès 15€, gare Saint-Pierre-des-Corps 20-30€, Amboise 55-65€, aéroport CDG 450€. Pas de majoration nuit, week-end ou jour férié. Estimez votre course en ligne." } },
+    { "@type": "Question", "name": "Combien coûte un VTC à Tours ?", "acceptedAnswer": { "@type": "Answer", "text": "Nos tarifs sont fixes et annoncés à l'avance. Courses locales dès 15€, gare Saint-Pierre-des-Corps 20 €, Amboise 55 €, aéroport CDG 450€. Pas de majoration nuit, week-end ou jour férié. Estimez votre course en ligne." } },
     
     { "@type": "Question", "name": "Quelle est la différence entre un VTC et un taxi ?", "acceptedAnswer": { "@type": "Answer", "text": "Un VTC fonctionne sur réservation préalable avec un prix fixe connu à l'avance. Un taxi peut être hélé dans la rue avec un compteur. Sur longue distance, le VTC est souvent plus avantageux. Lire notre comparatif complet." } },
     
@@ -1511,7 +1512,7 @@
       <ul>
         <li><a href="tel:+33624761518">06 24 76 15 18</a></li>
         <li><a href="mailto:gerrandleo@gmail.com">gerrandleo@gmail.com</a></li>
-        <li>65 rue de Parçay, 37100 Tours</li>
+        <li>Zone de service : Tours, Indre-et-Loire et La Défense</li>
         <li><a href="https://wa.me/33624761518?text=Bonjour%2C+je+souhaite+r%C3%A9server+un+VTC" target="_blank" rel="noopener" class="vtc-footer__wa">WhatsApp</a></li>
       </ul>
     </div>
