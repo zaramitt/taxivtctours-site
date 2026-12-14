@@ -1,0 +1,48 @@
+# File d'attente SEO – Green VTC
+
+Rotation : Côte d'Azur, Paris, Pro, Tours, Tours de Paris, puis on recommence.
+Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
+
+## Côte d'Azur
+- [x] VTC Nice — 2026-12-14 — /pages/vtc-nice
+- [ ] Taxi Cannes
+- [ ] VTC Cannes
+- [ ] Taxi Saint-Tropez
+- [ ] Taxi Monaco
+- [ ] Taxi Antibes
+- [ ] Taxi Nice Saint-Tropez
+- [ ] Taxi Nice Monaco
+- [ ] Taxi Nice Cannes
+- [ ] Chauffeur privé Côte d'Azur
+
+## Paris
+- [ ] Chauffeur privé Paris
+- [ ] VTC Paris 16
+- [ ] Taxi Nanterre
+- [ ] Taxi Neuilly-sur-Seine
+- [ ] VTC Paris aéroport CDG
+- [ ] VTC Paris Orly
+- [ ] Van avec chauffeur Paris (groupes)
+- [ ] Mercedes Classe S avec chauffeur Paris
+
+## Pro / jets / conciergeries
+- [ ] Chauffeur aviation d'affaires Le Bourget
+- [ ] Transfert jet privé Nice
+- [ ] Chauffeur aéroport Cannes-Mandelieu
+- [ ] Chauffeur pour conciergerie et hôtels Paris
+- [ ] Chauffeur pour conciergerie Côte d'Azur
+- [ ] Mise à disposition de chauffeur (à l'heure)
+- [ ] Transport de groupe en van (séminaires, mariages)
+
+## Tours
+- [ ] Taxi Joué-lès-Tours (page)
+- [ ] Taxi gare de Tours
+- [ ] VTC Amboise
+- [ ] Taxi Chinon (page)
+
+## Tours de Paris
+- [ ] Private tour of Paris by car (EN)
+- [ ] Paris by night private tour (EN)
+- [ ] Private driver in Paris (EN)
+- [ ] Loire Valley day trip from Paris (EN)
+- [ ] Visite de Paris en voiture avec chauffeur (FR)
