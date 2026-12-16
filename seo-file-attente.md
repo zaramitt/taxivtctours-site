@@ -16,6 +16,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - [ ] Chauffeur privé Côte d'Azur
 
 ## Paris
+- [x] VTC Paris (page chef de file) — 2026-12-16 — /pages/vtc-paris
 - [x] Chauffeur privé Paris — 2026-12-15 — /pages/chauffeur-prive-paris
 - [ ] VTC Paris 16
 - [ ] Taxi Nanterre
