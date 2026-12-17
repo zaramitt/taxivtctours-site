@@ -13,7 +13,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - [ ] Taxi Nice Saint-Tropez
 - [ ] Taxi Nice Monaco
 - [ ] Taxi Nice Cannes
-- [ ] Chauffeur privé Côte d'Azur
+- [x] Chauffeur privé Côte d'Azur (page chef de file) — 2026-12-17 — /pages/chauffeur-prive-cote-d-azur
 
 ## Paris
 - [x] VTC Paris (page chef de file) — 2026-12-16 — /pages/vtc-paris
