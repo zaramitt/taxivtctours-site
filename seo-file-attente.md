@@ -47,3 +47,6 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - [ ] Private driver in Paris (EN)
 - [ ] Loire Valley day trip from Paris (EN)
 - [ ] Visite de Paris en voiture avec chauffeur (FR)
+
+## Améliorations
+- 2026-12-20 — /blogs/journal/taxi-chinon — « taxi chinon » (320/mois) — départ 12e
