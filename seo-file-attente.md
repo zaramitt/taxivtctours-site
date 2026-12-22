@@ -50,3 +50,4 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 
 ## Améliorations
 - 2026-12-20 — /blogs/journal/taxi-chinon — « taxi chinon » (320/mois) — départ 12e
+- 2026-12-22 — / (page d'accueil) — « vtc tours » (590/mois) — départ 23e
