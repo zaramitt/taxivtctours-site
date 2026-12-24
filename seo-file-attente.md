@@ -27,7 +27,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - [ ] Mercedes Classe S avec chauffeur Paris
 
 ## Pro / jets / conciergeries
-- [ ] Chauffeur aviation d'affaires Le Bourget
+- [x] Chauffeur aviation d'affaires Le Bourget — 2026-12-24 — /pages/chauffeur-le-bourget
 - [ ] Transfert jet privé Nice
 - [ ] Chauffeur aéroport Cannes-Mandelieu
 - [ ] Chauffeur pour conciergerie et hôtels Paris
@@ -42,8 +42,8 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - [ ] Taxi Chinon (page)
 
 ## Tours de Paris
-- [ ] Private tour of Paris by car (EN)
-- [ ] Paris by night private tour (EN)
+- [x] Private tour of Paris by car (EN) — 2026-12-24 — /pages/private-paris-tour-by-car
+- [ ] Paris by night private tour (EN) — en partie couvert par /pages/private-paris-tour-by-car : ne créer que si une vraie différence
 - [ ] Private driver in Paris (EN)
 - [ ] Loire Valley day trip from Paris (EN)
 - [ ] Visite de Paris en voiture avec chauffeur (FR)
@@ -51,3 +51,14 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 ## Améliorations
 - 2026-12-20 — /blogs/journal/taxi-chinon — « taxi chinon » (320/mois) — départ 12e
 - 2026-12-22 — / (page d'accueil) — « vtc tours » (590/mois) — départ 23e
+- 2026-12-24 — /pages/chauffeur-prive-tours — « chauffeur privé tours » (34e, 77 affichages en 28 jours) : titre, texte, FAQ
+- 2026-12-24 — /blogs/journal/nouvel-an-tours-2026 — bouton en haut, transports de nuit 2026, VTC et taxi mieux distingués
+
+## Prochaines améliorations (Search Console, 28 jours au 22/12/2026, par ordre de priorité)
+1. « taxi tours gare » (20e, 33 affichages) et « taxi gare de tours » (21e) : une seule page, /pages/taxi-tours-gare-saint-pierre-des-corps ou un passage dédié dans /pages/taxi-tours
+2. « taxi la defense » (26e, 41) et « vtc la defense » (24e) : /blogs/journal/taxi-la-defense et /pages/vtc-la-defense, sans se concurrencer
+3. « vtc disneyland paris » (29e, 40) et « vtc cdg disneyland » (8e, 18) : /pages/vtc-tours-disneyland
+4. « private chauffeur tours » (33e, 31) et « taxi in tours france » (14e, 10) : créer une page EN « Taxi and private driver in Tours »
+5. « tarif taxi tours » (25e) et « taxi tours pas cher » (16e) : rapprocher les articles sur les tarifs
+6. « taxi amboise » (590/mois, pas classé) : /pages/vtc-tours-amboise et /blogs/journal/taxi-amboise
+7. « parking gare de tours » (10e, 1 351 affichages, 2 clics) : retravailler titre et description, ajouter un bouton
