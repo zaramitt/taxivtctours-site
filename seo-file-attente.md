@@ -53,6 +53,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - 2026-12-22 — / (page d'accueil) — « vtc tours » (590/mois) — départ 23e
 - 2026-12-24 — /pages/chauffeur-prive-tours — « chauffeur privé tours » (34e, 77 affichages en 28 jours) : titre, texte, FAQ
 - 2026-12-24 — /blogs/journal/nouvel-an-tours-2026 — bouton en haut, transports de nuit 2026, VTC et taxi mieux distingués
+- 2026-12-24 — /pages/vtc-tours-disneyland — « tours disneyland paris » (110/mois) — départ 30e : titre, H1, description, 5 H2 + FAQ, maillage (vtc-tours-paris, vtc-la-defense-disneyland)
 
 ## Prochaines améliorations (Search Console, 28 jours au 22/12/2026, par ordre de priorité)
 1. « taxi tours gare » (20e, 33 affichages) et « taxi gare de tours » (21e) : une seule page, /pages/taxi-tours-gare-saint-pierre-des-corps ou un passage dédié dans /pages/taxi-tours
