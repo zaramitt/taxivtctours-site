@@ -74,3 +74,7 @@ Règle : un prix fixe est toujours celui du VTC ; un taxi se paie au compteur. N
 
 ## Prévenir Bing (IndexNow)
 Clé publique : 7778bf7d29b6599894040b6c49881378 (fichier /7778bf7d29b6599894040b6c49881378.txt à la racine). Après chaque publication, si l'outil réseau le permet : ouvrir https://api.indexnow.org/indexnow?url=ADRESSE&key=7778bf7d29b6599894040b6c49881378
+
+## Avis Google (décisions de Léo, 26/12/2026)
+- Les clients vont directement sur Google : https://g.page/r/CVMVOLb9TU0pEBM/review. Pas de page intermédiaire ; /pages/notez-votre-course ne fait que rediriger (anciens QR codes et badges). Ne pas la recréer.
+- Ne pas publier de réponse aux avis sans son accord.
