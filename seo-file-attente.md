@@ -71,3 +71,6 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 5. « vtc nice » et « vtc aeroport nice » (44e à 64e) : /pages/vtc-nice, partie aéroport
 
 Règle : un prix fixe est toujours celui du VTC ; un taxi se paie au compteur. Ne jamais promettre un forfait taxi.
+
+## Prévenir Bing (IndexNow)
+Clé publique : 7778bf7d29b6599894040b6c49881378 (fichier /7778bf7d29b6599894040b6c49881378.txt à la racine). Après chaque publication, si l'outil réseau le permet : ouvrir https://api.indexnow.org/indexnow?url=ADRESSE&key=7778bf7d29b6599894040b6c49881378
