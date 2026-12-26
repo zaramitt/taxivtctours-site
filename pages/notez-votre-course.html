@@ -469,39 +469,16 @@
       <p class="vtc-rating__hint">Cliquez sur les étoiles pour noter</p>
     </div>
 
-    <div id="vtcRatingStep2Success" class="vtc-rating__step" hidden>
-      <svg class="vtc-rating__check" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#2e9e5b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-        <polyline points="22 4 12 14.01 9 11.01"/>
-      </svg>
-      <h2 class="vtc-rating__big-title">Merci pour votre 5 ★ !</h2>
-      <p class="vtc-rating__big-subtitle">Avant d'être redirigé vers Google, gardez notre contact pour vos prochaines courses :</p>
-
-      <a href="/assets/leo-chauffeur.vcf" download="leo-chauffeur.vcf" class="vtc-rating__contact-btn">
-        📇 Ajouter Léo à mes contacts
-      </a>
-
-      <p class="vtc-rating__redirect-note">Redirection vers Google dans <span id="vtcRatingCountdown">5</span> secondes…</p>
-      <p class="vtc-rating__manual"><a id="vtcRatingGoogleLink" href="#" target="_blank" rel="noopener">Laisser mon avis Google maintenant</a></p>
-    </div>
-
-    <div id="vtcRatingStep2Feedback" class="vtc-rating__step" hidden>
+    <div id="vtcRatingStep2" class="vtc-rating__step" hidden>
       <div class="vtc-rating__given-stars" id="vtcRatingGivenStars" aria-hidden="true"></div>
-      <h2 class="vtc-rating__big-title">Merci pour votre note</h2>
-      <p class="vtc-rating__big-subtitle">Votre retour a bien été pris en compte. Nous sommes désolés que votre expérience ne soit pas parfaite et faisons tout pour nous améliorer.</p>
-
-      <div class="vtc-rating__promo">
-        <p class="vtc-rating__promo-label">Pour vous remercier de votre retour</p>
-        <p class="vtc-rating__promo-headline"><strong>10% de réduction</strong> sur votre prochaine course</p>
-        <div class="vtc-rating__promo-code" id="vtcPromoCode">DESOLE10</div>
-        <p class="vtc-rating__promo-note">Mentionnez ce code lors de votre prochaine réservation</p>
-        <button type="button" class="vtc-btn vtc-rating__copy" id="vtcCopyPromo">Copier le code</button>
-      </div>
-
+      <h2 class="vtc-rating__big-title">Merci pour votre retour !</h2>
+      <p class="vtc-rating__big-subtitle" id="vtcRatingSorry" hidden>Quelque chose ne s'est pas bien passé ? Écrivez-nous sur <a href="https://wa.me/33624761518" target="_blank" rel="noopener">WhatsApp</a>, Léo vous répond personnellement.</p>
+      <p class="vtc-rating__big-subtitle">Vous pouvez partager votre avis sur Google, quel qu'il soit. Il aide les prochains voyageurs à choisir.</p>
+      <a id="vtcRatingGoogleLink" href="https://g.page/r/CVMVOLb9TU0pEBM/review" target="_blank" rel="noopener" class="vtc-btn vtc-btn--primary" style="color:#fff">Laisser mon avis sur Google</a>
+      <p></p>
       <a href="/assets/leo-chauffeur.vcf" download="leo-chauffeur.vcf" class="vtc-rating__contact-btn">
         📇 Ajouter Léo à mes contacts
       </a>
-
       <a href="/" class="vtc-rating__back">Retour au site</a>
     </div>
   </div>
@@ -509,74 +486,30 @@
 
 <script>
   (function () {
-    var googleUrl = "https:\/\/share.google\/MoDLxHswDSNKBHntr";
     var step1 = document.getElementById('vtcRatingStep1');
-    var step2Ok = document.getElementById('vtcRatingStep2Success');
-    var step2Bad = document.getElementById('vtcRatingStep2Feedback');
-    var givenStars = document.getElementById('vtcRatingGivenStars');
-    var googleLink = document.getElementById('vtcRatingGoogleLink');
-    var copyBtn = document.getElementById('vtcCopyPromo');
-
+    var step2 = document.getElementById('vtcRatingStep2');
+    var stars = document.querySelectorAll('.vtc-rating__star');
     function track(name, params) {
       if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
-      if (window.dataLayer && window.dataLayer.push) window.dataLayer.push(Object.assign({ event: name }, params || {}));
     }
-
-    document.querySelectorAll('.vtc-rating__star').forEach(function (btn) {
+    stars.forEach(function (btn) {
       btn.addEventListener('click', function () {
         var rating = parseInt(this.dataset.rating, 10);
         track('rating_submit', { value: rating });
-
-        if (rating === 5) {
-          step1.hidden = true;
-          step2Ok.hidden = false;
-          googleLink.href = googleUrl;
-          var countdownEl = document.getElementById('vtcRatingCountdown');
-          var seconds = 5;
-          countdownEl.textContent = seconds;
-          var interval = setInterval(function () {
-            seconds -= 1;
-            if (seconds <= 0) {
-              clearInterval(interval);
-              window.location.href = googleUrl;
-            } else {
-              countdownEl.textContent = seconds;
-            }
-          }, 1000);
-        } else {
-          step1.hidden = true;
-          step2Bad.hidden = false;
-          var filled = '★'.repeat(rating);
-          var empty = '☆'.repeat(5 - rating);
-          givenStars.textContent = filled + empty;
-        }
+        document.getElementById('vtcRatingGivenStars').textContent = '★'.repeat(rating) + '☆'.repeat(5 - rating);
+        document.getElementById('vtcRatingSorry').hidden = rating > 3;
+        step1.hidden = true;
+        step2.hidden = false;
       });
-
       btn.addEventListener('mouseenter', function () {
         var r = parseInt(this.dataset.rating, 10);
-        document.querySelectorAll('.vtc-rating__star').forEach(function (b, i) {
-          b.classList.toggle('vtc-rating__star--hover', i < r);
-        });
+        stars.forEach(function (b, i) { b.classList.toggle('vtc-rating__star--hover', i < r); });
       });
     });
-
     document.querySelector('.vtc-rating__stars').addEventListener('mouseleave', function () {
-      document.querySelectorAll('.vtc-rating__star').forEach(function (b) {
-        b.classList.remove('vtc-rating__star--hover');
-      });
+      stars.forEach(function (b) { b.classList.remove('vtc-rating__star--hover'); });
     });
-
-    if (copyBtn) {
-      copyBtn.addEventListener('click', function () {
-        var code = document.getElementById('vtcPromoCode').textContent.trim();
-        if (navigator.clipboard) {
-          navigator.clipboard.writeText(code).then(function () {
-            copyBtn.textContent = '✓ Copié !';
-            setTimeout(function () { copyBtn.textContent = 'Copier le code'; }, 2000);
-          });
-        }
-      });
-    }
+    document.getElementById('vtcRatingGoogleLink').addEventListener('click', function () { track('google_review_click'); });
   })();
 </script>
 
