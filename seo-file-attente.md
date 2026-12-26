@@ -54,12 +54,20 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - 2026-12-24 — /pages/chauffeur-prive-tours — « chauffeur privé tours » (34e, 77 affichages en 28 jours) : titre, texte, FAQ
 - 2026-12-24 — /blogs/journal/nouvel-an-tours-2026 — bouton en haut, transports de nuit 2026, VTC et taxi mieux distingués
 - 2026-12-24 — /pages/vtc-tours-disneyland — « tours disneyland paris » (110/mois) — départ 30e : titre, H1, description, 5 H2 + FAQ, maillage (vtc-tours-paris, vtc-la-defense-disneyland)
+- 2026-12-26 — /blogs/infos/taxi-tours-pas-cher — « tarif taxi tours » (25e) + « taxi tours pas cher » (16e) : réécrit avec la vraie grille 2026 (à mettre à jour dès l'arrêté 2027, vers février)
+- 2026-12-26 — /blogs/journal/parking-gare-de-tours — 10e, 1 351 affichages, 2 clics : prix ajoutés, titre, description
+- 2026-12-26 — /pages/taxi-tours-gare-saint-pierre-des-corps — « taxi gare de tours » (21e) : couvre les deux gares
+- 2026-12-26 — /pages/vtc-la-defense — « vtc la defense » (24e) : titre, accès, liens vers les guides
+- 2026-12-26 — bouton de réservation en haut de 105 articles
+
+## Pages en anglais
+- [x] Private driver and taxi in Tours, France — 2026-12-26 — /pages/private-driver-tours-france
 
 ## Prochaines améliorations (Search Console, 28 jours au 22/12/2026, par ordre de priorité)
-1. « taxi tours gare » (20e, 33 affichages) et « taxi gare de tours » (21e) : une seule page, /pages/taxi-tours-gare-saint-pierre-des-corps ou un passage dédié dans /pages/taxi-tours
-2. « taxi la defense » (26e, 41) et « vtc la defense » (24e) : /blogs/journal/taxi-la-defense et /pages/vtc-la-defense, sans se concurrencer
-3. « vtc disneyland paris » (29e, 40) et « vtc cdg disneyland » (8e, 18) : /pages/vtc-tours-disneyland
-4. « private chauffeur tours » (33e, 31) et « taxi in tours france » (14e, 10) : créer une page EN « Taxi and private driver in Tours »
-5. « tarif taxi tours » (25e) et « taxi tours pas cher » (16e) : rapprocher les articles sur les tarifs
-6. « taxi amboise » (590/mois, pas classé) : /pages/vtc-tours-amboise et /blogs/journal/taxi-amboise
-7. « parking gare de tours » (10e, 1 351 affichages, 2 clics) : retravailler titre et description, ajouter un bouton
+1. « taxi la defense » (26e, 41) : /blogs/journal/taxi-la-defense (la page VTC est faite, ne pas la concurrencer)
+2. « taxi amboise » (590/mois, pas classé) : /blogs/journal/taxi-amboise ; /pages/vtc-tours-amboise garde « vtc tours amboise »
+3. « taxi saint pierre des corps » (320/mois, 37e) : /blogs/journal/taxi-tours-saint-pierre-des-corps-prix
+4. « aeroport tours destinations » (939 affichages, 10e) et « parking aeroport tours » (494, 29e) : titres, prix réels, liens
+5. « vtc nice » et « vtc aeroport nice » (44e à 64e) : /pages/vtc-nice, partie aéroport
+
+Règle : un prix fixe est toujours celui du VTC ; un taxi se paie au compteur. Ne jamais promettre un forfait taxi.
