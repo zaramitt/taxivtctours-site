@@ -9,7 +9,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - [x] VTC Cannes — 2026-12-21 — /pages/vtc-cannes
 - [x] Taxi Saint-Tropez — 2026-12-23 — /pages/taxi-saint-tropez
 - [x] Taxi Monaco — 2026-12-25 — /pages/taxi-monaco
-- [ ] Taxi Antibes
+- [x] Taxi Antibes — 2026-12-27 — /pages/taxi-antibes
 - [ ] Taxi Nice Saint-Tropez
 - [ ] Taxi Nice Monaco
 - [ ] Taxi Nice Cannes
