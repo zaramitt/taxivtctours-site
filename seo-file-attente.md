@@ -63,6 +63,19 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 ## Pages en anglais
 - [x] Private driver and taxi in Tours, France — 2026-12-26 — /pages/private-driver-tours-france
 
+## PRIORITÉ jours pairs : pages lues par Google mais pas gardées (Search Console, 28/12/2026)
+Les enrichir vraiment (réponse plus complète, faits vérifiés, liens internes depuis des pages fortes), une par jour, puis cocher :
+- [ ] /blogs/journal/prix-vtc-tours-tarifs-2026 (prix fixes = VTC seulement ; aucun prix nouveau sans l'accord de Léo)
+- [ ] /blogs/journal/circuit-chateaux-loire-vtc-prive
+- [ ] /blogs/infos/chauffeur-prive-mariage-tours (ne pas concurrencer /pages/vtc-mariage-tours : fusionner par redirection si c'est la même intention)
+- [ ] /blogs/infos/taxi-tours-reservation-en-ligne
+- [ ] /blogs/journal/combien-de-temps-tours-cdg-vtc
+- [ ] /blogs/journal/vtc-puteaux
+- [ ] /blogs/journal/que-faire-tours-48h-guide
+- [ ] /blogs/infos/vtc-degustation-vouvray-depuis-tours
+- [ ] /blogs/infos/vtc-terre-du-son-depuis-tours
+Règle technique : une page de redirection vers une autre page du site n'a jamais de balise noindex.
+
 ## Prochaines améliorations (Search Console, 28 jours au 22/12/2026, par ordre de priorité)
 1. « taxi la defense » (26e, 41) : /blogs/journal/taxi-la-defense (la page VTC est faite, ne pas la concurrencer)
 2. « taxi amboise » (590/mois, pas classé) : /blogs/journal/taxi-amboise ; /pages/vtc-tours-amboise garde « vtc tours amboise »
