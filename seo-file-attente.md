@@ -59,13 +59,14 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - 2026-12-26 — /pages/taxi-tours-gare-saint-pierre-des-corps — « taxi gare de tours » (21e) : couvre les deux gares
 - 2026-12-26 — /pages/vtc-la-defense — « vtc la defense » (24e) : titre, accès, liens vers les guides
 - 2026-12-26 — bouton de réservation en haut de 105 articles
+- 2026-12-28 — /blogs/journal/prix-vtc-tours-tarifs-2026 — « prix vtc tours cdg » (12e, mais avec la mauvaise page : covoiturage-tours-paris) — page lue mais pas gardée : titre, description, intro, H2 CDG/Orly (450 €/400 €), FAQ + JSON-LD, liens depuis vtc-tours-aeroport-cdg et combien-de-temps-tours-cdg-vtc
 
 ## Pages en anglais
 - [x] Private driver and taxi in Tours, France — 2026-12-26 — /pages/private-driver-tours-france
 
 ## PRIORITÉ jours pairs : pages lues par Google mais pas gardées (Search Console, 28/12/2026)
 Les enrichir vraiment (réponse plus complète, faits vérifiés, liens internes depuis des pages fortes), une par jour, puis cocher :
-- [ ] /blogs/journal/prix-vtc-tours-tarifs-2026 (prix fixes = VTC seulement ; aucun prix nouveau sans l'accord de Léo)
+- [x] 2026-12-28 — /blogs/journal/prix-vtc-tours-tarifs-2026 (prix fixes = VTC seulement ; aucun prix nouveau sans l'accord de Léo)
 - [ ] /blogs/journal/circuit-chateaux-loire-vtc-prive
 - [ ] /blogs/infos/chauffeur-prive-mariage-tours (ne pas concurrencer /pages/vtc-mariage-tours : fusionner par redirection si c'est la même intention)
 - [ ] /blogs/infos/taxi-tours-reservation-en-ligne
