@@ -60,6 +60,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - 2026-12-26 — /pages/vtc-la-defense — « vtc la defense » (24e) : titre, accès, liens vers les guides
 - 2026-12-26 — bouton de réservation en haut de 105 articles
 - 2026-12-28 — /blogs/journal/prix-vtc-tours-tarifs-2026 — « prix vtc tours cdg » (12e, mais avec la mauvaise page : covoiturage-tours-paris) — page lue mais pas gardée : titre, description, intro, H2 CDG/Orly (450 €/400 €), FAQ + JSON-LD, liens depuis vtc-tours-aeroport-cdg et combien-de-temps-tours-cdg-vtc
+- 2026-12-30 — /blogs/journal/circuit-chateaux-loire-vtc-prive — « circuit châteaux de la loire » (210/mois, page lue mais pas gardée) : titre, description, intro, H2 2-3 jours, FAQ + JSON-LD, liens depuis vtc-tours-blois et vtc-tours-amboise
 
 ## Pages en anglais
 - [x] Private driver and taxi in Tours, France — 2026-12-26 — /pages/private-driver-tours-france
@@ -67,7 +68,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 ## PRIORITÉ jours pairs : pages lues par Google mais pas gardées (Search Console, 28/12/2026)
 Les enrichir vraiment (réponse plus complète, faits vérifiés, liens internes depuis des pages fortes), une par jour, puis cocher :
 - [x] 2026-12-28 — /blogs/journal/prix-vtc-tours-tarifs-2026 (prix fixes = VTC seulement ; aucun prix nouveau sans l'accord de Léo)
-- [ ] /blogs/journal/circuit-chateaux-loire-vtc-prive
+- [x] 2026-12-30 — /blogs/journal/circuit-chateaux-loire-vtc-prive
 - [ ] /blogs/infos/chauffeur-prive-mariage-tours (ne pas concurrencer /pages/vtc-mariage-tours : fusionner par redirection si c'est la même intention)
 - [ ] /blogs/infos/taxi-tours-reservation-en-ligne
 - [ ] /blogs/journal/combien-de-temps-tours-cdg-vtc
