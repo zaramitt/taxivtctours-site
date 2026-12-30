@@ -37,7 +37,7 @@
     b.className = 'vtc-consent';
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', 'Cookies');
-    b.innerHTML = '<p>Nous utilisons des cookies de mesure d’audience (Google) pour améliorer le site. ' +
+    b.innerHTML = '<p>Nous utilisons des cookies de mesure d’audience et de publicité (Google) pour améliorer le site et mesurer nos annonces. ' +
       '<a href="/policies/privacy-policy">En savoir plus</a></p>' +
       '<div class="vtc-consent__btns"><button type="button" data-c="no">Refuser</button>' +
       '<button type="button" data-c="yes" class="vtc-consent__ok">Accepter</button></div>';
