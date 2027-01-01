@@ -12,7 +12,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - [x] Taxi Antibes — 2026-12-27 — /pages/taxi-antibes
 - [x] Taxi Nice Saint-Tropez — 2026-12-29 — /pages/taxi-nice-saint-tropez
 - [x] Taxi Nice Monaco — 2026-12-31 — /pages/taxi-nice-monaco
-- [ ] Taxi Nice Cannes
+- [x] Taxi Nice Cannes — 2027-01-01 — /pages/taxi-nice-cannes
 - [x] Chauffeur privé Côte d'Azur (page chef de file) — 2026-12-17 — /pages/chauffeur-prive-cote-d-azur
 
 ## Paris
