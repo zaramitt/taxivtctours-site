@@ -61,6 +61,7 @@ Une ligne cochée = page créée (date + adresse) ou sujet déjà couvert.
 - 2026-12-26 — bouton de réservation en haut de 105 articles
 - 2026-12-28 — /blogs/journal/prix-vtc-tours-tarifs-2026 — « prix vtc tours cdg » (12e, mais avec la mauvaise page : covoiturage-tours-paris) — page lue mais pas gardée : titre, description, intro, H2 CDG/Orly (450 €/400 €), FAQ + JSON-LD, liens depuis vtc-tours-aeroport-cdg et combien-de-temps-tours-cdg-vtc
 - 2026-12-30 — /blogs/journal/circuit-chateaux-loire-vtc-prive — « circuit châteaux de la loire » (210/mois, page lue mais pas gardée) : titre, description, intro, H2 2-3 jours, FAQ + JSON-LD, liens depuis vtc-tours-blois et vtc-tours-amboise
+- 2027-01-02 — /blogs/journal/taxi-la-defense — « taxi la defense » (70/mois) — départ 25e (Google montrait cnit-la-defense-acces-vtc) : titre, description, texte resserré (886 mots, 6 H2), tarifs du compteur 2026 vérifiés (service-public, G7), forfaits VTC non autorisés retirés (restent sur /pages/vtc-la-defense), FAQ + JSON-LD, liens depuis vtc-paris-la-defense-arena et vtc-puteaux
 
 ## Pages en anglais
 - [x] Private driver and taxi in Tours, France — 2026-12-26 — /pages/private-driver-tours-france
@@ -79,7 +80,7 @@ Les enrichir vraiment (réponse plus complète, faits vérifiés, liens internes
 Règle technique : une page de redirection vers une autre page du site n'a jamais de balise noindex.
 
 ## Prochaines améliorations (Search Console, 28 jours au 22/12/2026, par ordre de priorité)
-1. « taxi la defense » (26e, 41) : /blogs/journal/taxi-la-defense (la page VTC est faite, ne pas la concurrencer)
+1. [fait le 2027-01-02] « taxi la defense » (26e, 41) : /blogs/journal/taxi-la-defense (la page VTC est faite, ne pas la concurrencer)
 2. « taxi amboise » (590/mois, pas classé) : /blogs/journal/taxi-amboise ; /pages/vtc-tours-amboise garde « vtc tours amboise »
 3. « taxi saint pierre des corps » (320/mois, 37e) : /blogs/journal/taxi-tours-saint-pierre-des-corps-prix
 4. « aeroport tours destinations » (939 affichages, 10e) et « parking aeroport tours » (494, 29e) : titres, prix réels, liens
